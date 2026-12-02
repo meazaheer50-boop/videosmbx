@@ -1,0 +1,10 @@
+*.wav
+*.mp4
+*.onnx
+*.bin
+__pycache__/
+stills/
+audio/
+auto/
+node_modules/
+.env

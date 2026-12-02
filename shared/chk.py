@@ -1,0 +1,2 @@
+import sys; sys.argv=['x','sfx']
+exec(open('/home/claude/cat/render.py').read().replace("print(json.dumps(pg.evaluate('sfxTimes()')))","print(json.dumps(pg.evaluate('''CLICKS.map(ct=>{let wp=CUR[0];for(const q of CUR)if(q.t<=ct)wp=q;return {ct:+ct.toFixed(2),arrive:+(wp.t+(wp.d||0)).toFixed(2),late:+(ct-(wp.t+(wp.d||0))).toFixed(2),scrollMove:+(scrollAt(ct+0.6)-scrollAt(ct)).toFixed(1),x:wp.x,y:wp.y}})''')))"))

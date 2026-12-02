@@ -1,0 +1,156 @@
+[
+ {
+  "id": "intro1",
+  "scene": "title",
+  "tone": "bright",
+  "text": "Welcome! [p:0.25] In this short guide, you'll learn how to create a *new item* in Zoho Books.",
+  "after": 0.6
+ },
+ {
+  "id": "list1",
+  "scene": "list",
+  "tone": "warm",
+  "text": "Start from the left sidebar, and open *Items*.",
+  "after": 0.3
+ },
+ {
+  "id": "list2",
+  "scene": "list",
+  "tone": "clear",
+  "text": "Then click the *New* button, at the top right.",
+  "after": 0.5
+ },
+ {
+  "id": "name",
+  "scene": "form",
+  "tone": "warm",
+  "text": "The New Item form opens. [p:0.25] First, type the item's *name*.",
+  "after": 0.4
+ },
+ {
+  "id": "type",
+  "scene": "form",
+  "tone": "clear",
+  "text": "Next, choose the *type*. [p:0.2] Pick *goods* for products you keep in stock, [p:0.1] or *service* for things like labour, or delivery.",
+  "after": 0.3
+ },
+ {
+  "id": "svc",
+  "scene": "form",
+  "tone": "calm",
+  "text": "Just remember, [p:0.1] service items don't track inventory.",
+  "after": 0.4
+ },
+ {
+  "id": "cat",
+  "scene": "form",
+  "tone": "warm",
+  "text": "You can also pick a category, a brand, and a manufacturer.",
+  "after": 0.3
+ },
+ {
+  "id": "img",
+  "scene": "form",
+  "tone": "bright",
+  "text": "On the right, add photos of your item. [p:0.15] Up to *fifteen* images, [p:0.1] each under *five* megabytes.",
+  "after": 0.5
+ },
+ {
+  "id": "unit",
+  "scene": "details",
+  "tone": "warm",
+  "text": "In Item Details, set the *unit*. [p:0.15] For example, [p:0.05] *pieces*.",
+  "after": 0.3
+ },
+ {
+  "id": "sku",
+  "scene": "details",
+  "tone": "clear",
+  "text": "Then type the *SKU*. [p:0.15] This is the item's unique code.",
+  "after": 0.5
+ },
+ {
+  "id": "ident",
+  "scene": "details",
+  "tone": "clear",
+  "text": "Need product codes too? [p:0.15] Click *Add Identifier*, [p:0.1] and fields for UPC, EAN, MPN and ISBN appear.",
+  "after": 0.3
+ },
+ {
+  "id": "ident2",
+  "scene": "details",
+  "tone": "calm",
+  "text": "UPC and EAN take *numbers only*. [p:0.1] MPN and ISBN can also use letters and hyphens.",
+  "after": 0.5
+ },
+ {
+  "id": "sales",
+  "scene": "sales",
+  "tone": "warm",
+  "text": "Now scroll down to Sales Information, [p:0.1] and enter the *selling price*.",
+  "after": 0.3
+ },
+ {
+  "id": "cost",
+  "scene": "sales",
+  "tone": "clear",
+  "text": "Under Purchase Information, enter the *cost price*. [p:0.15] Each one posts to its own account, [p:0.1] *Sales*, and *Cost of Sale*.",
+  "after": 0.3
+ },
+ {
+  "id": "tax",
+  "scene": "sales",
+  "tone": "calm",
+  "text": "Add a tax, and a description, if you need them.",
+  "after": 0.5
+ },
+ {
+  "id": "track",
+  "scene": "inv",
+  "tone": "warm",
+  "text": "Keep *Track Inventory* ticked, so Zoho counts your stock for you.",
+  "after": 0.3
+ },
+ {
+  "id": "warn",
+  "scene": "inv",
+  "tone": "serious",
+  "text": "Be careful. [p:0.2] Once the item has transactions, [p:0.1] you *can't* switch tracking on, or off.",
+  "after": 0.4
+ },
+ {
+  "id": "reorder",
+  "scene": "inv",
+  "tone": "warm",
+  "text": "Choose the inventory account, [p:0.1] then set a *reorder point*. [p:0.15] Zoho will remind you to restock, *before* you run out.",
+  "after": 0.5
+ },
+ {
+  "id": "returns",
+  "scene": "ful",
+  "tone": "clear",
+  "text": "Choose *Yes* for Returnable Item, if customers can return it.",
+  "after": 0.3
+ },
+ {
+  "id": "dims",
+  "scene": "ful",
+  "tone": "warm",
+  "text": "Then add the dimensions and weight, [p:0.1] to help with packing and shipping.",
+  "after": 0.5
+ },
+ {
+  "id": "save",
+  "scene": "save",
+  "tone": "bright",
+  "text": "Finally, click *Save*. [p:0.3] And that's it! [p:0.15] Your new item is ready for quotes, invoices, and bills.",
+  "after": 0.6
+ },
+ {
+  "id": "outro",
+  "scene": "outro",
+  "tone": "bright",
+  "text": "Next time, we'll look at *item categories*. [p:0.15] See you there!",
+  "after": 1.2
+ }
+]

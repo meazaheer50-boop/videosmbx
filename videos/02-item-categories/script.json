@@ -1,0 +1,15 @@
+[
+ {"id":"intro1","scene":"title","tone":"bright","text":"Welcome! [p:0.25] In this short guide, you'll learn how to create, and apply, an *item category* in Zoho Books.","after":0.6},
+ {"id":"why","scene":"open","tone":"warm","text":"Categories group similar items together, so they're easier to *find*, and to report on.","after":0.3},
+ {"id":"dd","scene":"open","tone":"clear","text":"On the New Item form, click the *Category* field.","after":0.3},
+ {"id":"mc","scene":"open","tone":"clear","text":"At the bottom of the list, choose *Manage Categories*.","after":0.5},
+ {"id":"list","scene":"manage","tone":"warm","text":"This window shows every category you've created.","after":0.3},
+ {"id":"addnew","scene":"manage","tone":"clear","text":"To make a new one, click *Add New Category*.","after":0.5},
+ {"id":"cname","scene":"add","tone":"warm","text":"First, type the *category name*. [p:0.2] For example, Coffee Tables.","after":0.3},
+ {"id":"parent","scene":"add","tone":"clear","text":"If it belongs inside a bigger group, [p:0.1] pick a *parent category*. [p:0.15] That makes it a *sub-category*, like Coffee Tables, under Living Room.","after":0.3},
+ {"id":"save","scene":"add","tone":"bright","text":"Then click *Save*. [p:0.2] You're taken back to the list.","after":0.5},
+ {"id":"apply1","scene":"apply","tone":"warm","text":"To use a category on your item, [p:0.1] hover over its row.","after":0.3},
+ {"id":"apply2","scene":"apply","tone":"clear","text":"Then click *Apply this Category*.","after":0.4},
+ {"id":"done","scene":"apply","tone":"bright","text":"And that's it! [p:0.15] The category now shows on your item.","after":0.5},
+ {"id":"outro","scene":"outro","tone":"bright","text":"Next time, we'll look at *managing your items*. [p:0.15] See you there!","after":1.2}
+]
